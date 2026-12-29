@@ -38,8 +38,8 @@ Use timestamped filenames (e.g. `2026-12-29_1430_NSG_inbound_original.png`) and 
 Follow these procedures in order. Each phase must complete before the next begins.
 
 1. Isolating — Block all network traffic and detach private interfaces
-2. Disk Imaging — Create full snapshots of all attached disks and export VHD files
-3. Memory Imaging — Compile a matching LiME module, transfer via managed disk, and capture memory through Serial Console
+2. Memory Imaging — Compile a matching LiME module, transfer via managed disk, and capture memory through Serial Console
+3. Disk Imaging — Create full snapshots of all attached disks and export VHD files
 4. Forensic Workstation — Set up an Azure forensic VM or off-domain air-gapped laptop and mount evidence for analysis
 
 ## Security review required
