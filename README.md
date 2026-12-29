@@ -10,8 +10,8 @@ Standard Operating Procedures for conducting digital forensics and incident resp
 |---|----------|-------------|
 | 1 | [Overview](01-overview.md) | Documentation setup, evidence handling, chain of custody, and cross-cutting security review checklist |
 | 2 | [Isolating the VM](02-isolating.md) | Network isolation using NSG deny-all rules and NIC detachment, with security considerations for partial isolation windows |
-| 3 | [Disk Imaging](03-disk-imaging.md) | Creating Azure disk snapshots, exporting via SAS URL, and hash verification for evidence integrity |
-| 4 | [Memory Imaging](04-memory-imaging.md) | Two methods for capturing volatile memory — AVML (Microsoft's tool, no kernel module) and LiME (kernel module approach) — with full security review callouts |
+| 3 | [Memory Imaging](03-memory-imaging.md) | Two methods for capturing volatile memory — AVML (Microsoft's tool, no kernel module) and LiME (kernel module approach) — with full security review callouts |
+| 4 | [Disk Imaging](04-disk-imaging.md) | Creating Azure disk snapshots, exporting via SAS URL, and hash verification for evidence integrity |
 | 5 | [Forensic Workstation](05-forensic-workstation.md) | Setting up an analysis environment (Azure VM or off-domain air-gapped laptop), mounting evidence with hardened flags, and running Volatility 3 |
 
 ## Key Security Considerations
